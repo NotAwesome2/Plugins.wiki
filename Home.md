@@ -1,1 +1,1 @@
-Welcome to the Plugins wiki!
+This wiki serves as a central place for NA2-specific user guides. See the sidebar on the right to jump to a specific topic.

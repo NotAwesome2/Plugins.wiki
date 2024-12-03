@@ -1,6 +1,1 @@
-* [[Chat|Chat]]
-* [[Creating levels|Creating-levels]]
-* [[Level permissions|Level-permissions]]
-* [[Portals|Portals]]
-* [[Message/Command blocks|Message-blocks]]
-* [[Bots/NPCs|Bots]]
+* [[Making Custom blocks|Custom-Blocks]]

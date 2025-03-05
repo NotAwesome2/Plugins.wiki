@@ -21,7 +21,7 @@ The fastest way to create a new block is to copy one that is already in the leve
 
 _
 
-1. Find a block in the B menu that is similar what you want to make. If you're not sure, just copy stone.
+1. Find a block in the B menu that is similar to what you want to make. If you're not sure, just copy stone.
 2. Look at its name or ID. You can use the *name without spaces* or the *ID* in commands.
 3. Use **/os lb copy [block]**
 4. Scroll down to the bottom of the B menu. You will see a new block.
